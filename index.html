@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Timetable - CSE Department</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 40px auto;
+            background-color: #fff;
+        }
+        caption {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        th, td {
+            border: 1px solid #000;
+            text-align: center;
+            padding: 8px;
+        }
+        th {
+            background-color: #eaeaea;
+        }
+        .nested-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .nested-table th, .nested-table td {
+            border: 1px solid #000;
+            font-size: 12px;
+            padding: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>College Timetable - CSE Department</caption>
+        <tr>
+            <th>Day / Time</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+            <th>2:00 - 3:00</th>
+            <th>3:00 - 4:00</th>
+        </tr>
+        <tr>
+            <th>Monday</th>
+            <td>Mathematics</td>
+            <td>English</td>
+            <td></td>
+            <td colspan="1">Break</td>
+            <td>Computer Lab</td>
+            <td colspan="2">Sports</td>
+        </tr>
+        <tr>
+            <th>Tuesday</th>
+            <td rowspan="2"></td>
+            <td colspan="2">C Programming</td>
+            <td>Break</td>
+            <td colspan="2">Electronics Lab</td>
+            <td>Library</td>
+        </tr>
+        <tr>
+            <th>Wednesday</th>
+            <td>Mathematics</td>
+            <td>English</td>
+            <td>Physics</td>
+            <td>Break</td>
+            <td colspan="2">
+                <table class="nested-table">
+                    <caption>Lab Details</caption>
+                    <tr>
+                        <th>Batch A</th>
+                        <td>DBMS Lab</td>
+                    </tr>
+                    <tr>
+                        <th>Batch B</th>
+                        <td>OS Lab</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <th>Thursday</th>
+            <td>Workshop</td>
+            <td colspan="2">Physics</td>
+            <td>Break</td>
+            <td>Mathematics</td>
+            <td>English</td>
+            <td>Seminar</td>
+        </tr>
+        <tr>
+            <th>Friday</th>
+            <td>Computer Networks</td>
+            <td>English</td>
+            <td>Physics</td>
+            <td>Break</td>
+            <td colspan="3">Project Work</td>
+        </tr>
+    </table>
+
+</body>
+</html>
